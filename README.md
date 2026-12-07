@@ -34,6 +34,7 @@
 | Day 019 | 达克效应 | [content/day-019.md](content/day-019.md) |
 | Day 020 | 认知失调：为什么事后我们总在替自己的决定辩护？ | [content/day-020.md](content/day-020.md) |
 | Day 021 | 行为博弈论：把"真实的人"放进棋盘 | [content/day-021.md](content/day-021.md) |
+| Day 022 | 最后通牒博弈：报价的上限由对方的退路决定 | [content/day-022.md](content/day-022.md) |
 
 ## 🧭 系列主线（30 天路线图）
 

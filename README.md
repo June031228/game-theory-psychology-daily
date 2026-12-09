@@ -35,6 +35,7 @@
 | Day 020 | 认知失调：为什么事后我们总在替自己的决定辩护？ | [content/day-020.md](content/day-020.md) |
 | Day 021 | 行为博弈论：把"真实的人"放进棋盘 | [content/day-021.md](content/day-021.md) |
 | Day 022 | 最后通牒博弈：报价的上限由对方的退路决定 | [content/day-022.md](content/day-022.md) |
+| Day 023 | 信任博弈：先伸手的人，凭什么不被辜负 | [content/day-023.md](content/day-023.md) |
 
 ## 🧭 系列主线（30 天路线图）
 

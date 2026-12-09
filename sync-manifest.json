@@ -2,7 +2,7 @@
   "project": "每日博弈论与心理学",
   "repo": "June031228/game-theory-psychology-daily",
   "total_days": 30,
-  "last_day": 22,
+  "last_day": 23,
   "published": [
     {
       "day": 1,
@@ -179,7 +179,16 @@
       "tdoc_url": "",
       "tdoc_file_id": "",
       "date": "2026-12-07"
+    },
+    {
+      "day": 23,
+      "topic": "信任博弈",
+      "github_path": "content/day-023.md",
+      "tdoc_url": "",
+      "tdoc_file_id": "",
+      "date": "2026-12-09"
     }
   ],
-  "next_action": "Day 023 信任博弈（Phase 3 行为博弈论第 3 天）"
+  "next_action": "Day 024 独裁者博弈（Phase 3 行为博弈论第 4 天）",
+  "cycle": 1
 }

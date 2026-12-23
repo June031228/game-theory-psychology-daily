@@ -36,6 +36,7 @@
 | Day 021 | 行为博弈论：把"真实的人"放进棋盘 | [content/day-021.md](content/day-021.md) |
 | Day 022 | 最后通牒博弈：报价的上限由对方的退路决定 | [content/day-022.md](content/day-022.md) |
 | Day 023 | 信任博弈：先伸手的人，凭什么不被辜负 | [content/day-023.md](content/day-023.md) |
+| Day 024 | 独裁者博弈：没人看见的时候，你还会给吗 | [content/day-024.md](content/day-024.md) |
 
 ## 🧭 系列主线（30 天路线图）
 
